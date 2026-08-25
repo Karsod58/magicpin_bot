@@ -8,7 +8,7 @@ import json
 import sys
 
 # Your deployed URL
-BOT_URL = "https://trafficai-dbbgf0hxebhcg8bq.centralindia-01.azurewebsites.net"
+BOT_URL = "https://buildwatch-a3fsecdtbvhbeufv.centralindia-01.azurewebsites.net"
 
 def test_endpoint(name, method, path, data=None, timeout=10):
     """Test a single endpoint."""
